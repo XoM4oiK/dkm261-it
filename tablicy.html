@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Электронные таблицы: назначение, возможности и обзор программных продуктов">
+    <meta name="author" content="Шатый Даниил Кириллович">
+    <title>Раздел 01. Электронные таблицы — ДКМ-261</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ДКМ-261 · Сайт-портфолио</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="contacts.html" class="nav-link">Автор и контакты</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <span class="theme-icon"></span>
+                </button>
+            </div>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-head">
+        <div class="container">
+            <div class="breadcrumbs"><a href="index.html">Главная</a> / Раздел 01</div>
+            <h1 class="page-title">Электронные таблицы: что это и чем работают</h1>
+            <p class="page-lead">Ячейки, адреса, формулы и пересчёт. Разбор назначения табличных процессоров и обзор программных продуктов, которыми пользуются на практике.</p>
+        </div>
+    </header>
+
+    <main class="article">
+        <div class="container">
+            <div class="article-inner">
+
+                <h2>Назначение</h2>
+                <p>Электронная таблица — это программа для обработки данных, представленных в виде прямоугольной таблицы. Рабочее поле состоит из ячеек, каждая из которых имеет адрес: номер столбца и номер строки, например A1 или F17. В ячейку вводят число, текст или формулу, а программа хранит не только значения, но и связи между ними.</p>
+                <p>Главное свойство табличного процессора — автоматический пересчёт. Формула записывается через знак равенства и ссылается на другие ячейки: если исходное число изменить, все зависимые результаты обновятся сами. В бухгалтерской книге такую правку пришлось бы делать вручную в каждой строке, и именно поэтому электронные таблицы вытеснили бумажные расчётные листы.</p>
+
+                <div class="callout">
+                    <b>Коротко</b>
+                    <p>Ячейка хранит значение или формулу. Формула содержит ссылки на другие ячейки. Изменение любого исходного значения запускает пересчёт всей цепочки зависимостей.</p>
+                </div>
+
+                <h2>Что умеет табличный процессор</h2>
+                <ul>
+                    <li><strong>Вычисления.</strong> Арифметика, статистические, логические, текстовые и финансовые функции: от суммы и среднего до поиска по таблице и расчёта платежа по кредиту.</li>
+                    <li><strong>Диаграммы.</strong> Данные превращаются в график или гистограмму, которая обновляется вместе с таблицей.</li>
+                    <li><strong>Сводные таблицы.</strong> Большой набор строк сворачивается в итоги по категориям без ручной пересборки.</li>
+                    <li><strong>Фильтрация, сортировка, условное форматирование.</strong> Видны нужные строки, а ячейки подсвечиваются по заданному правилу.</li>
+                    <li><strong>Анализ «что будет, если».</strong> Подбор параметра и таблицы данных показывают, как результат зависит от входного значения.</li>
+                    <li><strong>Импорт и обмен.</strong> Чтение CSV, текстовых файлов и баз данных, выгрузка отчётов.</li>
+                </ul>
+
+                <h2>Как это появилось</h2>
+                <p>Первой массовой электронной таблицей стала VisiCalc (1979) — она превратила персональный компьютер из игрушки в рабочий инструмент для расчётов. В 1983 году её сменил Lotus 1-2-3, а с 1985 года началась история Microsoft Excel: сначала версия для Macintosh, затем для Windows. Современные таблицы унаследовали ту же логику, что и первые программы: сетка ячеек, адресация и формулы со ссылками.</p>
+
+                <h2>Программные продукты</h2>
+                <p>Формат хранения — первое, на что стоит смотреть при выборе. Настольные пакеты работают с файлами на диске, облачные — с документом на сервере, к которому открыт общий доступ.</p>
+
+                <div class="table-wrap">
+                    <table>
+                        <tr><th>Продукт</th><th>Где работает</th><th>Формат</th><th>Особенность</th></tr>
+                        <tr><td>Microsoft Excel</td><td>Windows, macOS, веб, мобильные</td><td>.xlsx (Office Open XML)</td><td>Отраслевой стандарт в экономике и учёте; до 1 048 576 строк и 16 384 столбцов</td></tr>
+                        <tr><td>LibreOffice Calc</td><td>Windows, Linux, macOS</td><td>.ods (OpenDocument), читает .xlsx</td><td>Свободное ПО, бесплатный офисный пакет</td></tr>
+                        <tr><td>Google Таблицы</td><td>браузер, мобильные</td><td>облачный документ, экспорт в .xlsx</td><td>Совместная работа в реальном времени, история изменений, лимит 10 млн ячеек</td></tr>
+                        <tr><td>Apache OpenOffice Calc</td><td>Windows, Linux, macOS</td><td>.ods, .xls, .xlsx</td><td>Свободный пакет, наследник OpenOffice.org</td></tr>
+                        <tr><td>Gnumeric</td><td>Linux (GNOME), Windows</td><td>.gnumeric, .ods, .xlsx</td><td>Лёгкий и быстрый, сильная математическая часть</td></tr>
+                        <tr><td>Apple Numbers</td><td>macOS, iOS, iPadOS</td><td>.numbers, экспорт в .xlsx</td><td>Оформление «лист на холсте», удобно для отчётов</td></tr>
+                    </table>
+                </div>
+
+                <h2>Форматы и совместимость</h2>
+                <p>Открытые форматы описаны международными стандартами: Office Open XML (.docx, .xlsx, .pptx) — стандарт ISO/IEC 29500, OpenDocument (.odt, .ods, .odp) — ISO/IEC 26300. Поэтому файл, собранный в одном пакете, обычно открывается в другом, хотя сложные функции и макросы переносятся не всегда.</p>
+                <p>Практический вывод простой: для обмена с преподавателем или коллегой надёжнее формат, который открывается везде, а вычислительную часть лучше держать на простых функциях без макросов.</p>
+
+                <h2>Где применяют</h2>
+                <p>Таблицы — рабочий инструмент там, где нужен расчёт с прозрачной логикой: бюджеты и сметы, учебные ведомости, расчёт кредитов и графиков платежей, обработка результатов экспериментов, небольшие базы вроде списка товаров или контактов. Как только строк становятся сотни тысяч, а доступ нужен одновременно нескольким людям с разными правами, таблицу переносят в базу данных — об этом следующий раздел.</p>
+
+                <div class="sources">
+                    <b>Источники</b>
+                    <ol>
+                        <li>Microsoft Excel — официальная страница продукта: <a href="https://www.microsoft.com/ru-ru/microsoft-365/excel" target="_blank" rel="noopener noreferrer">microsoft.com/ru-ru/microsoft-365/excel</a></li>
+                        <li>LibreOffice Calc — возможности и загрузка: <a href="https://ru.libreoffice.org/discover/calc/" target="_blank" rel="noopener noreferrer">ru.libreoffice.org/discover/calc</a></li>
+                        <li>Google Таблицы — справка и ограничения: <a href="https://support.google.com/docs/answer/6000292" target="_blank" rel="noopener noreferrer">support.google.com/docs</a></li>
+                        <li>Gnumeric — описание проекта: <a href="https://www.gnumeric.org/" target="_blank" rel="noopener noreferrer">gnumeric.org</a></li>
+                        <li>ISO/IEC 29500 (Office Open XML): <a href="https://www.iso.org/standard/71691.html" target="_blank" rel="noopener noreferrer">iso.org/standard/71691</a></li>
+                        <li>ISO/IEC 26300 (OpenDocument): <a href="https://www.iso.org/standard/77818.html" target="_blank" rel="noopener noreferrer">iso.org/standard/77818</a></li>
+                    </ol>
+                </div>
+
+                <div class="pager">
+                    <a href="index.html">← На главную</a>
+                    <a href="hranenie.html">Раздел 02: хранение данных →</a>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 · Учебный сайт студента ДКМ-261 Шатый Д. К. · Дата обновления: 8 декабря 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

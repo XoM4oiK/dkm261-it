@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Типы баз данных: реляционные, документные, ключ-значение, колоночные, графовые. Примеры СУБД">
+    <meta name="author" content="Шатый Даниил Кириллович">
+    <title>Раздел 03. Типы баз данных — ДКМ-261</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ДКМ-261 · Сайт-портфолио</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="contacts.html" class="nav-link">Автор и контакты</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <span class="theme-icon"></span>
+                </button>
+            </div>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-head">
+        <div class="container">
+            <div class="breadcrumbs"><a href="index.html">Главная</a> / Раздел 03</div>
+            <h1 class="page-title">Типы баз данных</h1>
+            <p class="page-lead">Чем реляционная модель отличается от документной и графовой, где применяют каждую из них и какие СУБД относятся к реляционным.</p>
+        </div>
+    </header>
+
+    <main class="article">
+        <div class="container">
+            <div class="article-inner">
+
+                <h2>По какому признаку делят базы</h2>
+                <p>Базы данных классифицируют по модели, то есть по способу организации данных и связей между ними. Модель определяет, как записывается единица хранения: строка таблицы, документ, пара «ключ — значение», вершина графа. От неё зависит язык запросов, схема и то, под какие задачи систему разумно применять.</p>
+
+                <h2>Реляционная модель</h2>
+                <p>Данные хранятся в таблицах-отношениях. Столбцы описывают атрибуты и имеют тип, строки — записи. Связь между двумя таблицами задаётся ключами: первичный ключ однозначно определяет строку, внешний ключ ссылается на строку в другой таблице.</p>
+                <p>Запросы формулируются на SQL: язык описан стандартом ISO/IEC 9075 и поддерживается почти всеми реляционными системами, хотя диалекты различаются. Ключевые свойства — транзакционность (набор изменений применяется целиком или не применяется) и строгая схема, заданная заранее.</p>
+
+                <div class="table-wrap">
+                    <table>
+                        <tr><th>СУБД</th><th>Появление</th><th>Лицензия</th><th>Где применяют</th></tr>
+                        <tr><td>PostgreSQL</td><td>проект с 1986, имя с 1996</td><td>свободная, PostgreSQL License</td><td>универсальные системы, высокая нагрузка, геоданные</td></tr>
+                        <tr><td>MySQL</td><td>1995</td><td>свободная (GPL) и коммерческая</td><td>веб-приложения, сайты, небольшие сервисы</td></tr>
+                        <tr><td>MariaDB</td><td>2009, ответвление MySQL</td><td>свободная (GPL)</td><td>замена MySQL без смены кода</td></tr>
+                        <tr><td>Microsoft SQL Server</td><td>1989</td><td>коммерческая, есть бесплатная редакция</td><td>корпоративные системы на платформе Microsoft</td></tr>
+                        <tr><td>Oracle Database</td><td>1979</td><td>коммерческая</td><td>банки, телеком, крупный учёт</td></tr>
+                        <tr><td>SQLite</td><td>2000</td><td>общественное достояние</td><td>встраиваемые базы в приложениях и телефонах</td></tr>
+                    </table>
+                </div>
+
+                <h2>Нереляционные модели</h2>
+                <ul>
+                    <li><strong>Документная.</strong> Единица хранения — документ в JSON-подобном виде, схема гибкая. Пример: MongoDB.</li>
+                    <li><strong>Ключ — значение.</strong> Быстрый доступ по ключу к произвольному значению, часто в памяти. Пример: Redis.</li>
+                    <li><strong>Колоночная.</strong> Данные хранятся по столбцам, что ускоряет агрегаты по миллионам строк. Пример: ClickHouse.</li>
+                    <li><strong>Графовая.</strong> Вершины и рёбра со свойствами, обход связей без дорогих соединений. Пример: Neo4j.</li>
+                    <li><strong>Объектная и объектно-реляционная.</strong> Хранение объектов и наследования, продолжение реляционной идеи. Пример: PostgreSQL с расширениями.</li>
+                </ul>
+
+                <h2>Как выбрать</h2>
+                <p>Выбор определяется характером данных и запросов. Если структура устойчива, а отчётность строится на соединениях таблиц — берут реляционную СУБД. Если записи разнородны и меняются по составу полей — документную. Если нужен кэш и мгновенный доступ по ключу — хранилище «ключ — значение». Если считают агрегаты по огромным массивам событий — колоночную. Если главное — связи и маршруты, как в социальной сети или логистике — графовую.</p>
+                <p>На практике крупные проекты почти всегда используют несколько систем сразу: рабочую реляционную базу, кэш в памяти и отдельное хранилище для аналитики.</p>
+
+                <div class="sources">
+                    <b>Источники</b>
+                    <ol>
+                        <li>PostgreSQL — официальная документация: <a href="https://www.postgresql.org/docs/" target="_blank" rel="noopener noreferrer">postgresql.org/docs</a></li>
+                        <li>MySQL — справочное руководство: <a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer">dev.mysql.com/doc</a></li>
+                        <li>MariaDB — документация: <a href="https://mariadb.com/kb/en/documentation/" target="_blank" rel="noopener noreferrer">mariadb.com/kb/en/documentation</a></li>
+                        <li>Microsoft SQL Server: <a href="https://learn.microsoft.com/ru-ru/sql/sql-server/" target="_blank" rel="noopener noreferrer">learn.microsoft.com/ru-ru/sql/sql-server</a></li>
+                        <li>Oracle Database: <a href="https://docs.oracle.com/en/database/" target="_blank" rel="noopener noreferrer">docs.oracle.com/en/database</a></li>
+                        <li>SQLite: <a href="https://www.sqlite.org/about.html" target="_blank" rel="noopener noreferrer">sqlite.org/about.html</a></li>
+                        <li>MongoDB: <a href="https://www.mongodb.com/docs/" target="_blank" rel="noopener noreferrer">mongodb.com/docs</a></li>
+                        <li>Redis: <a href="https://redis.io/docs/latest/" target="_blank" rel="noopener noreferrer">redis.io/docs</a></li>
+                        <li>ClickHouse: <a href="https://clickhouse.com/docs" target="_blank" rel="noopener noreferrer">clickhouse.com/docs</a></li>
+                        <li>Neo4j: <a href="https://neo4j.com/docs/" target="_blank" rel="noopener noreferrer">neo4j.com/docs</a></li>
+                    </ol>
+                </div>
+
+                <div class="pager">
+                    <a href="hranenie.html">← Раздел 02: хранение данных</a>
+                    <a href="is.html">Раздел 04: информационные системы →</a>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 · Учебный сайт студента ДКМ-261 Шатый Д. К. · Дата обновления: 8 декабря 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

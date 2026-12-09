@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Учебный сайт-портфолио студента группы ДКМ-261 по дисциплине «Теоретические основы информатики»">
+    <meta name="keywords" content="электронные таблицы, базы данных, информационные системы, ТОИ, сайт-портфолио">
+    <meta name="author" content="Шатый Даниил Кириллович">
+    <title>Творческое задание «Сайт-портфолио» — ДКМ-261</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ДКМ-261 · Сайт-портфолио</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="contacts.html" class="nav-link">Автор и контакты</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <span class="theme-icon"></span>
+                </button>
+            </div>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="topic-num">Творческое задание · Теоретические основы информатики</p>
+                    <h1 class="hero-title">
+                        Учебный сайт студента <span class="highlight">ДКМ-261</span> Шатый Д. К.
+                    </h1>
+                    <p class="hero-subtitle">
+                        От электронной таблицы до информационной системы: четыре раздела о том,
+                        как хранят, считают и обрабатывают данные
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#topics" class="btn btn-primary">Разделы сайта</a>
+                        <a href="contacts.html" class="btn btn-secondary">Автор и контакты</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="code-snippet">
+                        <div class="code-header">
+                            <span class="code-title">index.html</span>
+                            <div class="code-controls">
+                                <span class="control red"></span>
+                                <span class="control yellow"></span>
+                                <span class="control green"></span>
+                            </div>
+                        </div>
+                        <div class="code-content">
+                            <div class="code-line"><span class="keyword">&lt;!DOCTYPE</span> <span class="module">html</span><span class="keyword">&gt;</span></div>
+                            <div class="code-line"><span class="keyword">&lt;html</span> <span class="variable">lang</span>=<span class="string">"ru"</span><span class="keyword">&gt;</span></div>
+                            <div class="code-line"><span class="keyword">&lt;head&gt;</span></div>
+                            <div class="code-line">&nbsp;&nbsp;<span class="keyword">&lt;title&gt;</span><span class="function">Сайт-портфолио</span><span class="keyword">&lt;/title&gt;</span></div>
+                            <div class="code-line"><span class="keyword">&lt;/head&gt;</span></div>
+                            <div class="code-line"><span class="keyword">&lt;body&gt;</span></div>
+                            <div class="code-line">&nbsp;&nbsp;<span class="keyword">&lt;h1&gt;</span><span class="function">ДКМ-261</span><span class="keyword">&lt;/h1&gt;</span></div>
+                            <div class="code-line">&nbsp;&nbsp;<span class="keyword">&lt;p&gt;</span><span class="function">Учебный сайт</span><span class="keyword">&lt;/p&gt;</span></div>
+                            <div class="code-line"><span class="keyword">&lt;/body&gt;</span></div>
+                            <div class="code-line"><span class="keyword">&lt;/html&gt;</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="topics" class="projects">
+            <div class="container">
+                <h2 class="section-title">Разделы сайта</h2>
+                <div class="topic-grid">
+                    <a class="topic-card" href="tablicy.html">
+                        <div class="topic-num">Раздел 01</div>
+                        <h3 class="topic-title">Электронные таблицы: что это и чем работают</h3>
+                        <p class="topic-desc">Ячейки, формулы, пересчёт. Обзор программных продуктов — от Excel и LibreOffice Calc до Google Таблиц.</p>
+                        <span class="topic-go">Открыть раздел →</span>
+                    </a>
+
+                    <a class="topic-card" href="hranenie.html">
+                        <div class="topic-num">Раздел 02</div>
+                        <h3 class="topic-title">Хранение и обработка данных</h3>
+                        <p class="topic-desc">Файлы, базы данных, хранилища. Что такое СУБД и почему данные отделяют от программ.</p>
+                        <span class="topic-go">Открыть раздел →</span>
+                    </a>
+
+                    <a class="topic-card" href="tipy-bd.html">
+                        <div class="topic-num">Раздел 03</div>
+                        <h3 class="topic-title">Типы баз данных</h3>
+                        <p class="topic-desc">Реляционные, документные, ключ-значение, колоночные и графовые модели. Примеры реальных СУБД.</p>
+                        <span class="topic-go">Открыть раздел →</span>
+                    </a>
+
+                    <a class="topic-card" href="is.html">
+                        <div class="topic-num">Раздел 04</div>
+                        <h3 class="topic-title">Информационные системы</h3>
+                        <p class="topic-desc">Из чего состоит система, как её классифицируют: от учётной программы до ERP и CRM.</p>
+                        <span class="topic-go">Открыть раздел →</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">О сайте</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            Сайт собран в рамках творческого задания по дисциплине «Теоретические основы
+                            информатики». Тема — информационные технологии и системы: от табличных расчётов
+                            до корпоративных информационных систем.
+                        </p>
+                        <p>
+                            Четыре внутренние страницы не выведены в меню: переход на них открывается только
+                            с главной страницы, как требует задание. На каждой странице указаны источники —
+                            официальная документация, стандарты и справочные материалы.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">4</div>
+                            <div class="stat-label">Раздела по теме</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">26</div>
+                            <div class="stat-label">Источников со ссылками</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">6</div>
+                            <div class="stat-label">Страниц сайта</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 · Учебный сайт студента ДКМ-261 Шатый Д. К. · Дата обновления: 8 декабря 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
